@@ -1,0 +1,36 @@
+:root {
+  --bg-alabaster: #f5f3ee;
+  --bg-stone: #ebe8e0;
+  --bg-outer: #e5e1d8;
+  --surface-card: #ffffff;
+  --surface-subtle: #f2efe8;
+  --surface-bubble-in: #eae7df;
+  --surface-bubble-out: #eaf1ff;
+  --surface-selected: #eff6ff;
+  --ink-primary: #181a1f;
+  --ink-secondary: #4b4a45;
+  --ink-muted: #64625c;
+  --border-hairline: #e6e2d8;
+  --track-idle: #e2ded4;
+  --max-cobalt: #2563eb;
+  --max-cobalt-pressed: #1d4ed8;
+  --stamp-emerald: #16a34a;
+  --ticket-mint-bg: #dcfce7;
+  --ticket-mint-ink: #15803d;
+  --punch-vermilion: #e53935;
+  --stamp-amber: #d97706;
+}
+
+@supports (color: oklch(0 0 0)) {
+  :root {
+    --bg-alabaster: oklch(0.964 0.008 85);
+    --bg-stone: oklch(0.931 0.011 84);
+    --surface-card: oklch(1 0 0);
+    --ink-primary: oklch(0.215 0.008 265);
+    --ink-muted: oklch(0.495 0.008 82);
+    --max-cobalt: oklch(0.546 0.215 262);
+    --stamp-emerald: oklch(0.627 0.174 149);
+    --punch-vermilion: oklch(0.585 0.218 26);
+    --stamp-amber: oklch(0.68 0.165 68);
+  }
+}
